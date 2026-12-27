@@ -5,8 +5,6 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=3B82F6¢er=true&vCenter=true&width=660&lines=Ricardo+Mu%C3%B1oz+Hern%C3%A1ndez+%C2%B7+Ing.+en+Computaci%C3%B3n;Sistemas+Distribuidos%2C+BPM%2C+Web+%26+Entornos+3D;UATx+%C2%B7+Promedio+8.4%2F10+%C2%B7+Tlaxco%2C+Tlaxcala)](https://git.io/typing-svg)
-
 <br/>
 
 ![OS](https://img.shields.io/badge/Style-Y2K%20%2F%20Cyber-1E3A8A?style=for-the-badge&labelColor=0F172A&color=1D4ED8)
