@@ -4,7 +4,7 @@
 
 <br/>
 
-# `> RICARDO_MUÑOZ_HERNÁNDEZ.exe`
+# `> RICARDO_MUÑOZ_HERNÁNDEZ`
 
 <sub>`// Ing. en Computación (UATx)  ·  Sistemas Distribuidos  ·  BPM  ·  Entornos 3D`</sub>
 
