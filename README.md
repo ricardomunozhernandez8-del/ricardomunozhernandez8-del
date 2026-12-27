@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Tu imagen subida al repositorio -->
-<img src="./bannear1.jpg" width="600" alt="Banner Y2K Cybercore — Ricardo Muñoz Hernández" />
+<img src="./bannear1.jpg" width="100%" alt="Banner Y2K Cybercore — Ricardo Muñoz Hernández" />
 
 <br/>
 
