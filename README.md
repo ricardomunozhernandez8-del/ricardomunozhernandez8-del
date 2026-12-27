@@ -10,8 +10,6 @@
 <br/>
 
 ![OS](https://img.shields.io/badge/Style-Y2K%20%2F%20Cyber-1E3A8A?style=for-the-badge&labelColor=0F172A&color=1D4ED8)
-![Degree](https://img.shields.io/badge/UATx-Ing.%20en%20Computaci%C3%B3n-2563EB?style=for-the-badge&labelColor=0F172A)
-![GPA](https://img.shields.io/badge/Promedio-8.4%20%2F%2010-60A5FA?style=for-the-badge&labelColor=0F172A&color=60A5FA&logoColor=0F172A)
 
 </div>
 
