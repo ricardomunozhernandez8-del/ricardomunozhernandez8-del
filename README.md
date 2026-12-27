@@ -19,14 +19,11 @@
 ---
 
 ```text
-[ SYSTEM_LOG // 2026 ]
+[ UATX// 2026 ]
 Estudiante de 8.º semestre en Ingeniería en Computación.
 Enfoque: desarrollo de software, sistemas distribuidos y modelado de procesos (BPM).
 Intereses activos: apps móviles, arquitectura empresarial, videojuegos y automatización.
 ```
-
-### `C:\My_Computer\Stack>`
-
 <p align="left">
   <img src="https://img.shields.io/badge/Java-1D4ED8?style=flat-square&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-2563EB?style=flat-square&logo=python&logoColor=white" />
