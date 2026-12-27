@@ -18,21 +18,21 @@
 ---
 
 ### `C:\Users\Ricardo\README.md`
-> Estudiante de 8.º semestre de **Ingeniería en Computación** con formación en desarrollo de software, sistemas distribuidos y modelado de procesos de negocio (BPM), con interés en aplicaciones móviles, arquitectura empresarial, videojuegos y automatización[cite: 11].
+> Estudiante de 8.º semestre de **Ingeniería en Computación** con formación en desarrollo de software, sistemas distribuidos y modelado de procesos de negocio (BPM), con interés en aplicaciones móviles, arquitectura empresarial, videojuegos y automatización.
 
 ### `My Computer` — Stack & Herramientas
 * **Lenguajes:** `Java` · `Python` · `PHP` · `HTML` · `JavaScript` · `C` · `C++`
 * **Datos y BPM:** `MySQL` · `Bizagi Modeler`
-* **Entornos:** `Visual Studio Code` · `NetBeans` · `Eclipse` · `Git / GitHub`[cite: 11]
+* **Entornos:** `Visual Studio Code` · `NetBeans` · `Eclipse` · `Git / GitHub`
 
 ### `Explorer` — Proyectos
 
 | Archivo / Carpeta | Descripción | Tipo |
 | :--- | :--- | :--- |
-| **[DFA_Digital_Fingers_Access](https://github.com/ricardomunozhernandez8-del/DFA_Digital_Fingers_Access)** | Control de acceso con simulación biométrica y QR, BD en tiempo real y modelo en cascada (Facultad UATx) | `.exe / docs`[cite: 9, 11] |
-| **[CIRA_Web_site](https://github.com/ricardomunozhernandez8-del/CIRA_Web_site)** | Sitio HTML para investigadores del Centro de Investigación en Reproducción Animal en servidor académico | `.html`[cite: 9, 11] |
-| **[Aplicacion_cifrado_decifrado](https://github.com/ricardomunozhernandez8-del/Aplicacion_cifrado_decifrado)** | Cifrado y descifrado de mensajes mediante conmutación y hash con contraseña | `.java`[cite: 9] |
-| **[MUSEO_CARLOS_GONZALES_TLAXCO_3D](https://github.com/ricardomunozhernandez8-del/MUSEO_CARLOS_GONZALES_TLAXCO_3D)** | Entorno virtual interactivo del museo de Tlaxco, Tlaxcala | `.3d / app`[cite: 9] |
+| **[DFA_Digital_Fingers_Access](https://github.com/ricardomunozhernandez8-del/DFA_Digital_Fingers_Access)** | Control de acceso con simulación biométrica y QR, BD en tiempo real y modelo en cascada (Facultad UATx) | `.exe / docs`|
+| **[CIRA_Web_site](https://github.com/ricardomunozhernandez8-del/CIRA_Web_site)** | Sitio HTML para investigadores del Centro de Investigación en Reproducción Animal en servidor académico | `.html` |
+| **[Aplicacion_cifrado_decifrado](https://github.com/ricardomunozhernandez8-del/Aplicacion_cifrado_decifrado)** | Cifrado y descifrado de mensajes mediante conmutación y hash con contraseña | `.java`|
+| **[MUSEO_CARLOS_GONZALES_TLAXCO_3D](https://github.com/ricardomunozhernandez8-del/MUSEO_CARLOS_GONZALES_TLAXCO_3D)** | Entorno virtual interactivo del museo de Tlaxco, Tlaxcala | `.3d / app` |
 
 <details>
 <summary><b>⚠️ Reminder.exe — Formación, certificaciones e idioma</b></summary>
@@ -41,7 +41,7 @@
 
 * **Licenciatura en Ingeniería en Computación** — Promedio `8.4 / 10` (aplicaciones móviles, modelado de procesos de negocio, arquitectura empresarial y diseño de videojuegos).
 * **Certificaciones:** Introducción a Bizagi Modeler (modelamiento de procesos) y programación de sistemas domóticos (CETATI).
-* **Idioma:** Inglés — comprensión lectora intermedia, pronunciación básica[cite: 11].
+* **Idioma:** Inglés — comprensión lectora intermedia, pronunciación básica.
 
 </details>
 
@@ -50,7 +50,7 @@
 
 <br/>
 
-* **Correo:** `ricardomunozhernandez8@gmail.com`[cite: 11]
+* **Correo:** `ricardomunozhernandez8@gmail.com`.
 
 </details>
 
