@@ -7,13 +7,13 @@
 
 <br/>
 
-![OS](https://img.shields.io/badge/Style-Y2K%20%2F%20Cyber-1E3A8A?style=for-the-badge&labelColor=0F172A&color=1D4ED8)
+![OS](Ricardo Muñoz Hernandez )
 
 </div>
 
 ---
 
-### `C:\Users\Ricardo\README.md`
+
 > Estudiante de 8.º semestre de **Ingeniería en Computación** con formación en desarrollo de software, sistemas distribuidos y modelado de procesos de negocio (BPM), con interés en aplicaciones móviles, arquitectura empresarial, videojuegos y automatización.
 
 ### `My Computer` — Stack & Herramientas
